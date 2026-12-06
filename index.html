@@ -125,7 +125,7 @@ footer .en{display:block;font-size:11.5px;letter-spacing:.08em;color:#8B8577;mar
     <div class="grid3">
       <a class="mini" href="tel:+201146131620"><svg><use href="#i-call"/></svg>اتصال</a>
       <a class="mini" href="mailto:husseinsalahlaw@gmail.com"><svg><use href="#i-mail"/></svg>إيميل</a>
-      <a class="mini" href="assets/hussein-salah.vcf" download><svg><use href="#i-save"/></svg>احفظ الرقم</a>
+      <a class="mini" id="save" href="assets/hussein-salah.vcf"><svg><use href="#i-save"/></svg>احفظ الرقم</a>
     </div>
   </div>
 </nav>
@@ -211,6 +211,18 @@ document.getElementById('f').addEventListener('submit',e=>{
   const v=id=>document.getElementById(id).value.trim();
   const msg=`السلام عليكم، أنا ${v('n')}\nنوع الموضوع: ${v('t')}\n${v('m')}`;
   location.href='https://wa.me/201146131620?text='+encodeURIComponent(msg);
+});
+// "Save number": on Android open the phone's own "new contact" screen, already filled in;
+// elsewhere (iPhone, desktop) open the contact card, which the phone offers to add to Contacts.
+document.getElementById('save').addEventListener('click',e=>{
+  if(!/Android/i.test(navigator.userAgent)) return;
+  e.preventDefault();
+  const x=(k,v)=>'S.'+k+'='+encodeURIComponent(v)+';';
+  const fallback=new URL('assets/hussein-salah.vcf',location.href).href;
+  location.href='intent:#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.dir/raw_contact;'
+    +x('name','المستشار حسين صلاح')+x('phone','+201146131620')+'i.phone_type=2;'
+    +x('email','husseinsalahlaw@gmail.com')+x('company','مؤسسة الصلاح للمحاماة والاستشارات القانونية')
+    +x('job_title','المؤسس - محامٍ')+x('browser_fallback_url',fallback)+'end';
 });
 </script>
 </body>

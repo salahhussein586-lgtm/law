@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:صلاح;حسين;;الأستاذ;
+FN:الأستاذ حسين صلاح
+ORG:مؤسسة الصلاح للمحاماة والاستشارات القانونية
+TITLE:المؤسس - محامٍ
+TEL;TYPE=CELL,VOICE:+201146131620
+EMAIL;TYPE=INTERNET:husseinsalahlaw@gmail.com
+ADR;TYPE=WORK:;;53 مول الكابيتال، خلف محكمة القاهرة الجديدة;التجمع الخامس;القاهرة;;مصر
+ADR;TYPE=WORK:;;1 شارع الجامع، آخر فيصل;الهرم;الجيزة;;مصر
+END:VCARD

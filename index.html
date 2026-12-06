@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الأستاذ حسين صلاح | مؤسسة الصلاح للمحاماة والاستشارات القانونية</title>
+<meta name="description" content="مؤسسة الصلاح للمحاماة والاستشارات القانونية - التجمع الخامس والهرم.">
+<meta name="theme-color" content="#111317">
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Amiri;src:url(assets/Amiri-Bold.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:Cairo;src:url(assets/Cairoslntwght.ttf);font-weight:200 1000;font-display:swap}
+@font-face{font-family:Raleway;src:url(assets/Raleway_wght.ttf);font-weight:100 900;font-display:swap}
+:root{
+  --char:#111317;--velvet:#1C2027;--gold:#D4AF37;--pgold:#9A761E;--ivory:#FAF8F3;--hi:#F3DC8A;
+  --line:#E7DFCC;--muted:#5B5F66;--r:18px;
+  --dots-dark:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Cpath d='M0 -3.4L3.4 0L0 3.4L-3.4 0Z M26 -3.4L29.4 0L26 3.4L22.6 0Z M0 22.6L3.4 26L0 29.4L-3.4 26Z M26 22.6L29.4 26L26 29.4L22.6 26Z' fill='%233A3322'/%3E%3Cpath d='M13 11.6L14.4 13L13 14.4L11.6 13Z' fill='%233A3322'/%3E%3C/svg%3E");
+  --dots-light:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M0 -2.6L2.6 0L0 2.6L-2.6 0Z M24 -2.6L26.6 0L24 2.6L21.4 0Z M0 21.4L2.6 24L0 26.6L-2.6 24Z M24 21.4L26.6 24L24 26.6L21.4 24Z' fill='%23E6DABD'/%3E%3Cpath d='M12 10.9L13.1 12L12 13.1L10.9 12Z' fill='%23E6DABD'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Cairo,system-ui,sans-serif;background:var(--ivory);color:var(--velvet);line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.en{font-family:Raleway,sans-serif;font-feature-settings:'lnum' 1;direction:ltr;unicode-bidi:isolate}
+.wrap{max-width:560px;margin:0 auto;padding:0 20px}
+
+/* ---------- hero ---------- */
+.hero{background:var(--char);background-image:radial-gradient(ellipse 70% 60% at 50% 38%,var(--char) 35%,transparent 75%),var(--dots-dark);color:var(--ivory);text-align:center;padding:42px 0 34px;position:relative}
+.hero .logo{width:min(62vw,250px);height:auto;display:block;margin:0 auto 10px}
+.hero .pre{font-weight:600;font-size:15px;color:#C9C3B4;letter-spacing:.02em}
+.hero h1{font-family:Amiri,serif;font-weight:700;font-size:clamp(44px,13vw,60px);line-height:1.15;color:var(--gold);margin:-2px 0 6px}
+.hero .role{font-size:15px;color:#E9E4D8}
+.hero .role b{color:var(--gold);font-weight:700}
+.hero .role-en{font-size:12.5px;color:#9E9886;margin-top:2px;letter-spacing:.04em}
+.rule{width:64px;height:2px;background:var(--gold);opacity:.7;margin:18px auto 0;border-radius:2px}
+
+/* ---------- quick actions ---------- */
+.actions{margin-top:-1px;background:var(--char);padding:0 0 30px}
+.btn-wa{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--gold);color:var(--char);font-weight:800;font-size:18px;border-radius:14px;padding:15px 18px;box-shadow:0 8px 24px rgba(212,175,55,.18)}
+.btn-wa svg{width:26px;height:26px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.mini{display:flex;flex-direction:column;align-items:center;gap:4px;border:1px solid #3A3322;border-radius:14px;padding:12px 6px;color:#E9E4D8;font-size:13px;font-weight:600}
+.mini svg{width:22px;height:22px;color:var(--gold)}
+
+/* ---------- sections ---------- */
+section{padding:40px 0 8px}
+.kicker{display:flex;align-items:center;gap:10px;color:var(--pgold);font-weight:700;font-size:13px;letter-spacing:.06em;margin-bottom:6px}
+.kicker::before{content:"";width:8px;height:8px;background:var(--pgold);transform:rotate(45deg)}
+h2{font-family:Amiri,serif;font-size:30px;line-height:1.3;color:var(--char);margin-bottom:12px}
+p.lead{font-size:16.5px;color:var(--velvet)}
+.motto{margin-top:18px;border-right:3px solid var(--gold);padding:6px 14px 6px 0;font-family:Amiri,serif;font-size:22px;color:var(--pgold)}
+
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 14px}
+.card svg{width:28px;height:28px;color:var(--pgold);margin-bottom:6px}
+.card h3{font-size:16px;font-weight:800;color:var(--char);line-height:1.4}
+.card p{font-size:13.5px;color:var(--muted);line-height:1.6;margin-top:4px}
+
+.steps{counter-reset:s;display:grid;gap:12px}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.step::before{counter-increment:s;content:counter(s);font-family:Raleway;font-weight:700;font-feature-settings:'lnum' 1;flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--char);color:var(--gold);font-size:16px}
+.step h3{font-size:16px;font-weight:800;color:var(--char);line-height:1.5}
+.step p{font-size:14px;color:var(--muted);line-height:1.6}
+
+.office{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-bottom:12px;position:relative;overflow:hidden}
+.office::after{content:"";position:absolute;inset:0 auto 0 0;width:90px;background:var(--dots-light);opacity:.9;-webkit-mask:linear-gradient(to left,transparent,#000);mask:linear-gradient(to left,transparent,#000)}
+.office h3{font-size:17px;font-weight:800;color:var(--char)}
+.office p{font-size:14.5px;color:var(--muted);margin:2px 0 10px;position:relative;z-index:1}
+.office a{display:inline-flex;gap:6px;align-items:center;font-weight:700;font-size:14px;color:var(--pgold);position:relative;z-index:1}
+.office a svg{width:18px;height:18px}
+
+form{background:var(--char);background-image:var(--dots-dark);border-radius:22px;padding:22px 18px;color:var(--ivory)}
+form h2{color:var(--gold)}
+form p{font-size:14px;color:#C9C3B4;margin-bottom:14px}
+label{display:block;font-size:13px;font-weight:700;color:#E9E4D8;margin:10px 0 5px}
+input,select,textarea{width:100%;font:inherit;font-size:15px;color:var(--char);background:var(--ivory);border:1px solid #3A3322;border-radius:12px;padding:12px 14px}
+textarea{min-height:96px;resize:vertical}
+button{margin-top:16px;width:100%;font:inherit;font-weight:800;font-size:17px;background:var(--gold);color:var(--char);border:0;border-radius:14px;padding:14px;cursor:pointer}
+.note{font-size:12.5px!important;color:#9E9886!important;margin:10px 0 0!important;text-align:center}
+
+footer{text-align:center;padding:36px 0 44px;color:var(--muted);font-size:13px}
+footer .en{display:block;font-size:11.5px;letter-spacing:.08em;color:#8B8577;margin-top:2px}
+
+.fab{position:fixed;left:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:var(--char);color:var(--gold);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);border:1px solid #3A3322;z-index:9}
+.fab svg{width:28px;height:28px}
+
+@media (min-width:760px){
+  body{background:#EFEBE1}
+  .page{max-width:600px;margin:28px auto;background:var(--ivory);border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(17,19,23,.15)}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M5.2 18.1A8.6 8.6 0 1 1 7.8 20l-4.2 1Z"/><g transform="translate(7.6 7.4) scale(.4)"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></g></symbol>
+  <symbol id="i-call" viewBox="0 0 24 24"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.8 6.6 12 12.8l8.2-6.2"/></g></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.5" cy="8.5" r="3.5"/><path d="M3 19.5c.8-3.3 3.4-5 6.5-5s5.7 1.7 6.5 5M18.5 8v6M15.5 11h6"/></g></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17M7 20h10M5 6h14M5 6l-3 7a3 3 0 0 0 6 0ZM19 6l-3 7a3 3 0 0 0 6 0Z"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6Z"/><path d="m8.8 12 2.2 2.2 4.2-4.4" stroke-linecap="round"/></g></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3h8l4 4v14H6Z"/><path d="M14 3v4h4M9 12h6M9 15.5h6M9 9h2"/></g></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5h4v5"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></g></symbol>
+</svg>
+
+<div class="page">
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="assets/R01_logo_metallic_raleway.svg" alt="شعار مؤسسة الصلاح">
+    <div class="pre">الأستاذ</div>
+    <h1>حسين صلاح</h1>
+    <div class="role"><b>مؤسس</b> مؤسسة الصلاح للمحاماة والاستشارات القانونية</div>
+    <div class="role-en en">Founder · Al Salah Law Firm &amp; Legal Consultancy</div>
+    <div class="rule"></div>
+  </div>
+</header>
+
+<nav class="actions" aria-label="تواصل سريع">
+  <div class="wrap">
+    <a class="btn-wa" href="https://wa.me/201146131620"><svg><use href="#i-wa"/></svg>تواصل على واتساب</a>
+    <div class="grid3">
+      <a class="mini" href="tel:+201146131620"><svg><use href="#i-call"/></svg>اتصال</a>
+      <a class="mini" href="mailto:husseinsalahlaw@gmail.com"><svg><use href="#i-mail"/></svg>إيميل</a>
+      <a class="mini" href="assets/hussein-salah.vcf" download><svg><use href="#i-save"/></svg>احفظ الرقم</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section id="about">
+    <div class="kicker">عن المؤسسة</div>
+    <h2>العدل ينبع من الصلاح</h2>
+    <p class="lead">مؤسسة الصلاح للمحاماة والاستشارات القانونية مكتب يقوم على دراسة دقيقة للأوراق، ووضوح كامل مع الموكل في كل خطوة، والتزام صارم بسرية كل ما يُعرض علينا.</p>
+    <div class="motto">«الأمانة أولًا، ثم الإتقان»</div>
+  </section>
+
+  <section id="areas">
+    <div class="kicker">مجالات العمل</div>
+    <h2>كيف يمكننا مساعدتك</h2>
+    <div class="cards">
+      <div class="card"><svg><use href="#i-scale"/></svg><h3>القضايا الجنائية</h3><p>الجنح والجنايات، أمام كل درجات التقاضي.</p></div>
+      <div class="card"><svg><use href="#i-doc"/></svg><h3>القضايا المدنية</h3><p>المطالبات والتعويضات ونزاعات الملكية.</p></div>
+      <div class="card"><svg><use href="#i-home"/></svg><h3>الأحوال الشخصية</h3><p>النفقة والحضانة والمواريث.</p></div>
+      <div class="card"><svg><use href="#i-shield"/></svg><h3>العقود والاستشارات</h3><p>صياغة العقود ومراجعتها والرأي القانوني.</p></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="kicker">طريقة العمل</div>
+    <h2>ثلاث خطوات واضحة</h2>
+    <div class="steps">
+      <div class="step"><div><h3>تواصل معنا</h3><p>رسالة على واتساب أو مكالمة، ونحدد معك موعدًا.</p></div></div>
+      <div class="step"><div><h3>دراسة الأوراق</h3><p>نقرأ مستنداتك كاملة ونسمع منك تفاصيل الموقف.</p></div></div>
+      <div class="step"><div><h3>خطة مكتوبة</h3><p>نشرح لك الموقف القانوني والخيارات المتاحة والخطوة التالية بوضوح.</p></div></div>
+    </div>
+  </section>
+
+  <section id="offices">
+    <div class="kicker">المكاتب</div>
+    <h2>تشرفنا زيارتك</h2>
+    <div class="office">
+      <h3>مكتب التجمع الخامس</h3>
+      <p>53 مول الكابيتال، خلف محكمة القاهرة الجديدة، التجمع الخامس</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Capital+Mall+New+Cairo+Court+Fifth+Settlement"><svg><use href="#i-pin"/></svg>افتح على الخريطة</a>
+    </div>
+    <div class="office">
+      <h3>مكتب الهرم</h3>
+      <p>1 شارع الجامع، آخر فيصل، الهرم، الجيزة</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Faisal+Haram+Giza"><svg><use href="#i-pin"/></svg>افتح على الخريطة</a>
+    </div>
+  </section>
+
+  <section id="consult">
+    <form id="f">
+      <h2>اطلب استشارة</h2>
+      <p>اكتب موضوعك باختصار، وهيوصلنا على واتساب مباشرة.</p>
+      <label for="n">الاسم</label><input id="n" required autocomplete="name">
+      <label for="t">نوع الموضوع</label>
+      <select id="t"><option>جنائي</option><option>مدني</option><option>أحوال شخصية</option><option>عقود واستشارات</option><option>أخرى</option></select>
+      <label for="m">الموضوع باختصار</label><textarea id="m" required></textarea>
+      <button type="submit">إرسال على واتساب</button>
+      <p class="note">ما تكتبه هنا يُرسل لنا وحدنا، ولا يُحفظ على هذه الصفحة.</p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  مؤسسة الصلاح للمحاماة والاستشارات القانونية
+  <span class="en">AL SALAH LAW FIRM &amp; LEGAL CONSULTANCY</span>
+</footer>
+</div>
+
+<a class="fab" href="https://wa.me/201146131620" aria-label="واتساب"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const msg=`السلام عليكم، أنا ${v('n')}\nنوع الموضوع: ${v('t')}\n${v('m')}`;
+  location.href='https://wa.me/201146131620?text='+encodeURIComponent(msg);
+});
+</script>
+</body>
+</html>

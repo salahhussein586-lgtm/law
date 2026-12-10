@@ -4,216 +4,684 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>الأستاذ حسين صلاح | مؤسسة الصلاح للمحاماة والاستشارات القانونية</title>
-<meta name="description" content="مؤسسة الصلاح للمحاماة والاستشارات القانونية: القضايا الجنائية والمدنية والأحوال الشخصية والعقود والشركات. مكتبان في التجمع الخامس والهرم.">
+<meta name="description" content="مؤسسة الصلاح للمحاماة والاستشارات القانونية — الأستاذ حسين صلاح. التمثيل القانوني والمرافعة والاستشارات في القضايا الجنائية والمدنية والأحوال الشخصية والعقود والشركات. التجمع الخامس والهرم.">
 <meta name="theme-color" content="#111317">
 <meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="assets/R01_logo_metallic_raleway.svg">
 <style>
 @font-face{font-family:Amiri;src:url(assets/Amiri-Bold.ttf);font-weight:700;font-display:swap}
 @font-face{font-family:Cairo;src:url(assets/Cairoslntwght.ttf);font-weight:200 1000;font-display:swap}
 @font-face{font-family:Raleway;src:url(assets/Raleway_wght.ttf);font-weight:100 900;font-display:swap}
+
 :root{
-  --char:#111317;--velvet:#1C2027;--gold:#D4AF37;--pgold:#9A761E;--ivory:#FAF8F3;--hi:#F3DC8A;
-  --line:#E7DFCC;--muted:#5B5F66;--r:18px;
-  --dots-dark:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Cpath d='M0 -3.4L3.4 0L0 3.4L-3.4 0Z M26 -3.4L29.4 0L26 3.4L22.6 0Z M0 22.6L3.4 26L0 29.4L-3.4 26Z M26 22.6L29.4 26L26 29.4L22.6 26Z' fill='%233A3322'/%3E%3Cpath d='M13 11.6L14.4 13L13 14.4L11.6 13Z' fill='%233A3322'/%3E%3C/svg%3E");
-  --dots-light:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M0 -2.6L2.6 0L0 2.6L-2.6 0Z M24 -2.6L26.6 0L24 2.6L21.4 0Z M0 21.4L2.6 24L0 26.6L-2.6 24Z M24 21.4L26.6 24L24 26.6L21.4 24Z' fill='%23E6DABD'/%3E%3Cpath d='M12 10.9L13.1 12L12 13.1L10.9 12Z' fill='%23E6DABD'/%3E%3C/svg%3E");
+  --char:#111317;
+  --velvet:#1C2027;
+  --gold:#D4AF37;
+  --pgold:#9A761E;
+  --ivory:#FAF8F3;
+  --paper:#FFFFFF;
+  --hi:#F3DC8A;
+  --line:#E5DCC8;
+  --muted:#525760;
+  --dots-ivory:#D9C9A3;
+  --dots-black:#3A3322;
+  --r:18px;
+  /* Full-strength N4 Thuluth rhombus lattice (exact card colours, never lightened) */
+  --pat-dark:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Cpath d='M0 -3.4L3.4 0L0 3.4L-3.4 0Z M26 -3.4L29.4 0L26 3.4L22.6 0Z M0 22.6L3.4 26L0 29.4L-3.4 26Z M26 22.6L29.4 26L26 29.4L22.6 26Z' fill='%233A3322'/%3E%3Cpath d='M13 11.6L14.4 13L13 14.4L11.6 13Z' fill='%233A3322'/%3E%3C/svg%3E");
+  --pat-light:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M0 -2.8L2.8 0L0 2.8L-2.8 0Z M24 -2.8L26.8 0L24 2.8L21.2 0Z M0 21.2L2.8 24L0 26.8L-2.8 24Z M24 21.2L26.8 24L24 26.8L21.2 24Z' fill='%23D9C9A3'/%3E%3Cpath d='M12 10.8L13.2 12L12 13.2L10.8 12Z' fill='%23D9C9A3'/%3E%3C/svg%3E");
 }
+
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Cairo,system-ui,sans-serif;background:var(--ivory);color:var(--velvet);line-height:1.75;-webkit-font-smoothing:antialiased}
+body{
+  font-family:Cairo,system-ui,sans-serif;
+  background:var(--ivory);
+  color:var(--velvet);
+  line-height:1.78;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
 a{color:inherit;text-decoration:none}
 .en{font-family:Raleway,sans-serif;font-feature-settings:'lnum' 1;direction:ltr;unicode-bidi:isolate}
-.wrap{max-width:560px;margin:0 auto;padding:0 20px}
+.num{font-family:Raleway,sans-serif;font-feature-settings:'lnum' 1,'tnum' 1;direction:ltr;unicode-bidi:isolate}
 
-/* ---------- hero ---------- */
-.hero{background:var(--char);background-image:radial-gradient(ellipse 70% 60% at 50% 38%,var(--char) 35%,transparent 75%),var(--dots-dark);color:var(--ivory);text-align:center;padding:42px 0 34px;position:relative}
-.hero .logo{width:min(62vw,250px);height:auto;display:block;margin:0 auto 10px}
-.hero .pre{font-weight:600;font-size:15px;color:#C9C3B4;letter-spacing:.02em}
-.hero h1{font-family:Amiri,serif;font-weight:700;font-size:clamp(44px,13vw,60px);line-height:1.15;color:var(--gold);margin:-2px 0 6px}
-.hero .role{font-size:15px;color:#E9E4D8}
-.hero .role b{color:var(--gold);font-weight:700}
-.hero .role-en{font-size:12.5px;color:#9E9886;margin-top:2px;letter-spacing:.04em}
-.rule{width:64px;height:2px;background:var(--gold);opacity:.7;margin:18px auto 0;border-radius:2px}
+.wrap{max-width:600px;margin:0 auto;padding:0 20px}
 
-/* ---------- quick actions ---------- */
-.actions{margin-top:-1px;background:var(--char);padding:0 0 30px}
-.btn-wa{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--gold);color:var(--char);font-weight:800;font-size:18px;border-radius:14px;padding:15px 18px;box-shadow:0 8px 24px rgba(212,175,55,.18)}
-.btn-wa svg{width:26px;height:26px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
-.mini{display:flex;flex-direction:column;align-items:center;gap:4px;border:1px solid #3A3322;border-radius:14px;padding:12px 6px;color:#E9E4D8;font-size:13px;font-weight:600}
-.mini svg{width:22px;height:22px;color:var(--gold)}
+/* ---------- Sticky Executive Topbar (Always visible on Desktop; glides in on scroll on Mobile) ---------- */
+.topbar{
+  position:fixed;top:0;right:0;left:0;z-index:40;
+  background:rgba(17,19,23,.95);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid #2A2519;
+  color:var(--ivory);
+  transform:translateY(-105%);
+  transition:transform .24s ease;
+}
+.topbar.vis{transform:translateY(0)}
+.topbar-in{
+  max-width:1080px;margin:0 auto;padding:10px 20px;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+}
+.brand-mini{display:flex;align-items:center;gap:10px}
+.brand-mini svg{width:32px;height:30px;flex:none}
+.brand-mini-txt{line-height:1.22}
+.brand-mini-txt b{display:block;font-family:Amiri,serif;font-size:16.5px;color:var(--gold);font-weight:700}
+.brand-mini-txt span{display:block;font-size:10.5px;color:#B8B1A0;font-weight:600}
+.topnav{display:none;align-items:center;gap:24px;font-size:13.5px;font-weight:600;color:#DDD6C5}
+.topnav a{transition:color .18s}
+.topnav a:hover{color:var(--gold)}
+.top-cta{
+  display:inline-flex;align-items:center;gap:7px;
+  background:rgba(212,175,55,.12);border:1px solid rgba(212,175,55,.48);
+  color:var(--hi);font-size:12.5px;font-weight:700;
+  padding:6px 13px;border-radius:999px;white-space:nowrap;transition:all .18s;
+}
+.top-cta:hover{background:var(--gold);color:var(--char)}
+.top-cta svg{width:15px;height:15px}
 
-/* ---------- sections ---------- */
-section{padding:40px 0 8px}
-.kicker{display:flex;align-items:center;gap:10px;color:var(--pgold);font-weight:700;font-size:13px;letter-spacing:.06em;margin-bottom:6px}
-.kicker::before{content:"";width:8px;height:8px;background:var(--pgold);transform:rotate(45deg)}
-h2{font-family:Amiri,serif;font-size:30px;line-height:1.3;color:var(--char);margin-bottom:12px}
-p.lead{font-size:16.5px;color:var(--velvet)}
+/* ---------- Unified Royal Hero + Actions Stage (Zero Seam, Protected Elliptical Halo) ---------- */
+.stage{
+  background-color:var(--char);
+  background-image:
+    radial-gradient(ellipse 300px 370px at 50% 42%, var(--char) 65%, rgba(17,19,23,.86) 81%, transparent 100%),
+    var(--pat-dark);
+  color:var(--ivory);
+  padding:30px 0 30px;
+  border-bottom:2px solid #2B2418;
+  position:relative;
+}
+.hero-inner{text-align:center;display:flex;flex-direction:column;align-items:center}
 
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 14px}
-.card svg{width:28px;height:28px;color:var(--pgold);margin-bottom:6px}
-.card h3{font-size:16px;font-weight:800;color:var(--char);line-height:1.4}
-.card p{font-size:13.5px;color:var(--muted);line-height:1.6;margin-top:4px}
+/* Master Vector R01 Emblem Crown */
+.emblem-wrap{
+  width:min(50vw,196px);
+  margin:0 auto 10px;
+  filter:drop-shadow(0 10px 24px rgba(0,0,0,.45));
+}
+.emblem-wrap svg{width:100%;height:auto;display:block}
 
+/* Motto Badge ("العدل ينبع من الصلاح") */
+.motto-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  color:var(--hi);font-family:Amiri,serif;font-size:15.5px;
+  background:rgba(28,32,39,.82);
+  border:1px solid #3A3322;
+  padding:2px 15px 4px;border-radius:999px;
+  margin-bottom:12px;
+}
+.motto-pill i{width:5.5px;height:5.5px;background:var(--gold);transform:rotate(45deg);display:inline-block}
+
+/* Card-Matched Symmetric Identity Block */
+.id-block{display:inline-flex;flex-direction:column;align-items:center;max-width:100%}
+.id-pre{font-size:14.5px;font-weight:600;color:#CFC8B8;line-height:1.3}
+.hero h1{
+  font-family:Amiri,serif;font-weight:700;
+  font-size:clamp(42px,11.8vw,60px);
+  line-height:1.12;color:var(--gold);
+  margin:0 0 6px;
+}
+.id-founder{font-size:14px;font-weight:700;color:var(--gold);letter-spacing:.02em;line-height:1.35}
+.id-firm-ar{
+  font-size:clamp(13.2px,3.85vw,17.5px);
+  font-weight:600;color:#F2EDE2;
+  white-space:nowrap;line-height:1.45;
+}
+.id-firm-en{
+  font-size:clamp(10px,2.95vw,13.5px);
+  font-weight:500;color:#B8B09E;
+  white-space:nowrap;line-height:1.4;margin-top:2px;
+}
+.id-rule{
+  height:1.5px;width:100%;
+  background:linear-gradient(90deg,rgba(212,175,55,.25),var(--gold),rgba(212,175,55,.25));
+  margin:12px 0 0;border-radius:2px;
+}
+
+/* Quick Action Dock */
+.actions{margin-top:18px;width:100%;max-width:460px}
+.btn-wa{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  background:linear-gradient(180deg,#DFBE52 0%,#CFA532 100%);
+  color:var(--char);font-weight:800;font-size:17px;
+  border-radius:14px;padding:14px 18px;
+  box-shadow:0 10px 26px rgba(212,175,55,.22);
+  transition:transform .16s,box-shadow .16s;
+}
+.btn-wa:hover{transform:translateY(-1px);box-shadow:0 14px 32px rgba(212,175,55,.3)}
+.btn-wa svg{width:23px;height:23px;flex:none}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:9px}
+.mini{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
+  background:rgba(28,32,39,.85);
+  border:1px solid #3A3322;border-radius:14px;
+  padding:11px 6px;color:#EDE7DA;font-size:12.5px;font-weight:600;
+  transition:border-color .18s,background .18s;
+}
+.mini:hover{border-color:var(--gold);background:#20252E}
+.mini svg{width:20px;height:20px;color:var(--gold)}
+
+/* ---------- Main Content Sections ---------- */
+main{padding-bottom:24px}
+section{padding:42px 0 8px;scroll-margin-top:68px}
+.sec-head{margin-bottom:18px}
+.kicker{
+  display:inline-flex;align-items:center;gap:9px;
+  color:var(--pgold);font-weight:700;font-size:13px;letter-spacing:.04em;margin-bottom:10px;
+}
+.kicker::before{content:"";width:7px;height:7px;background:var(--pgold);transform:rotate(45deg)}
+h2{font-family:Amiri,serif;font-size:clamp(26px,6vw,34px);line-height:1.34;color:var(--char)}
+.sec-sub{font-size:14.5px;color:var(--muted);margin-top:4px}
+
+/* About Section + 3 Institutional Pillars */
+.about-box{
+  background:var(--paper);border:1px solid var(--line);border-radius:20px;
+  padding:22px 20px;box-shadow:0 6px 24px rgba(17,19,23,.03);
+  position:relative;overflow:hidden;
+}
+.about-box::before{content:"";position:absolute;top:0;right:0;left:0;height:3px;background:linear-gradient(90deg,transparent,var(--pgold),transparent)}
+p.lead{font-size:15.5px;color:var(--velvet);line-height:1.86}
+p.lead strong{color:var(--char);font-weight:700}
+.pillars{display:grid;grid-template-columns:1fr;gap:10px;margin-top:16px;padding-top:16px;border-top:1px solid var(--line)}
+.pillar{display:flex;align-items:flex-start;gap:11px;background:var(--ivory);border:1px solid #ECE5D5;border-radius:14px;padding:12px 14px}
+.pillar i{flex:none;width:7.5px;height:7.5px;background:var(--pgold);transform:rotate(45deg);margin-top:9px}
+.pillar b{display:block;font-size:14.5px;color:var(--char);font-weight:800;line-height:1.4}
+.pillar span{display:block;font-size:13px;color:var(--muted);line-height:1.58;margin-top:2px}
+
+/* 4 Practice Area Cards */
+.cards{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:540px){.cards{grid-template-columns:1fr 1fr;gap:14px}}
+.card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+  padding:20px 18px;display:flex;flex-direction:column;justify-content:space-between;
+  box-shadow:0 4px 18px rgba(17,19,23,.025);
+  transition:border-color .18s,transform .18s;
+}
+.card:hover{border-color:#CBB993;transform:translateY(-2px)}
+.card-top{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.card-ico{
+  width:42px;height:42px;border-radius:12px;
+  background:var(--ivory);border:1px solid var(--line);
+  display:grid;place-items:center;flex:none;color:var(--pgold);
+}
+.card-ico svg{width:22px;height:22px}
+.card h3{font-family:Amiri,serif;font-size:22px;font-weight:700;color:var(--char);line-height:1.25}
+.card p{font-size:14px;color:var(--muted);line-height:1.72}
+.card-tags{
+  display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding-top:10px;border-top:1px dashed #EAE2D0;
+}
+.card-tags span{font-size:11.5px;font-weight:700;color:var(--pgold);background:#F8F4EA;padding:2px 9px;border-radius:6px}
+
+/* 3 Method Steps */
 .steps{counter-reset:s;display:grid;gap:12px}
-.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px}
-.step::before{counter-increment:s;content:counter(s);font-family:Raleway;font-weight:700;font-feature-settings:'lnum' 1;flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--char);color:var(--gold);font-size:16px}
-.step h3{font-size:16px;font-weight:800;color:var(--char);line-height:1.5}
-.step p{font-size:14px;color:var(--muted);line-height:1.6}
+.step{
+  display:flex;gap:14px;align-items:flex-start;
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-family:Raleway,sans-serif;font-weight:700;font-feature-settings:'lnum' 1,'tnum' 1;
+  flex:none;width:40px;height:40px;border-radius:12px;
+  display:grid;place-items:center;
+  background:var(--char);color:var(--gold);font-size:14px;letter-spacing:.04em;
+  border:1px solid #3A3322;
+}
+.step h3{font-size:16px;font-weight:800;color:var(--char);line-height:1.45}
+.step p{font-size:14px;color:var(--muted);line-height:1.68;margin-top:3px}
 
-.clist{display:grid;gap:10px}
-.clist a{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}
-.clist svg{grid-row:1/3;width:24px;height:24px;color:var(--pgold)}
-.clist span{font-size:13px;color:var(--muted);line-height:1.4}
-.clist b{font-weight:600;font-size:16.5px;color:var(--char);text-align:right;line-height:1.5;word-break:break-all}
-.office{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;margin-bottom:12px;position:relative;overflow:hidden}
-.office::after{content:"";position:absolute;inset:0 auto 0 0;width:90px;background:var(--dots-light);opacity:.9;-webkit-mask:linear-gradient(to left,transparent,#000);mask:linear-gradient(to left,transparent,#000)}
-.office h3{font-size:17px;font-weight:800;color:var(--char)}
-.office p{font-size:14.5px;color:var(--muted);margin:2px 0 10px;position:relative;z-index:1}
-.office a{display:inline-flex;gap:6px;align-items:center;font-weight:700;font-size:14px;color:var(--pgold);position:relative;z-index:1}
-.office a svg{width:18px;height:18px}
+/* Two Office Branches + Direct Contact */
+.offices-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.office{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+  padding:20px 18px;position:relative;overflow:hidden;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.office::after{
+  content:"";position:absolute;inset:0 auto 0 0;width:92px;
+  background:var(--pat-light);
+  -webkit-mask:linear-gradient(to left,transparent,#000 85%);
+  mask:linear-gradient(to left,transparent,#000 85%);
+  pointer-events:none;
+}
+.office-badge{
+  display:inline-block;align-self:flex-start;
+  font-size:11.5px;font-weight:700;color:var(--pgold);
+  background:var(--ivory);border:1px solid var(--line);
+  padding:2px 10px;border-radius:999px;margin-bottom:8px;
+}
+.office h3{font-family:Amiri,serif;font-size:22px;color:var(--char);line-height:1.3}
+.office p{font-size:14.5px;color:var(--velvet);margin:6px 0 14px;position:relative;z-index:1;line-height:1.65}
+.office a{
+  display:inline-flex;gap:7px;align-items:center;align-self:flex-start;
+  font-weight:700;font-size:13.5px;color:var(--char);
+  background:var(--ivory);border:1px solid #DDD2BA;
+  padding:7px 13px;border-radius:10px;position:relative;z-index:1;
+  transition:border-color .18s,background .18s;
+}
+.office a:hover{border-color:var(--pgold);background:#F3EDE0}
+.office a svg{width:17px;height:17px;color:var(--pgold)}
 
-form{background:var(--char);background-image:var(--dots-dark);border-radius:22px;padding:22px 18px;color:var(--ivory)}
-form h2{color:var(--gold)}
-form p{font-size:14px;color:#C9C3B4;margin-bottom:14px}
-label{display:block;font-size:13px;font-weight:700;color:#E9E4D8;margin:10px 0 5px}
-input,select,textarea{width:100%;font:inherit;font-size:15px;color:var(--char);background:var(--ivory);border:1px solid #3A3322;border-radius:12px;padding:12px 14px}
-textarea{min-height:96px;resize:vertical}
-button{margin-top:16px;width:100%;font:inherit;font-weight:800;font-size:17px;background:var(--gold);color:var(--char);border:0;border-radius:14px;padding:14px;cursor:pointer}
-.note{font-size:12.5px!important;color:#9E9886!important;margin:10px 0 0!important;text-align:center}
+.clist{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px}
+.clist a{
+  display:flex;align-items:center;gap:14px;
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--r);
+  padding:15px 18px;transition:border-color .18s;
+}
+.clist a:hover{border-color:var(--pgold)}
+.clist-ico{
+  width:42px;height:42px;border-radius:50%;
+  background:var(--char);color:var(--gold);
+  display:grid;place-items:center;flex:none;
+}
+.clist-ico svg{width:20px;height:20px}
+.clist-body span{display:block;font-size:12.5px;color:var(--muted);line-height:1.35}
+.clist-body b{display:block;font-weight:700;font-size:16px;color:var(--char);line-height:1.45;word-break:break-all}
 
-footer{text-align:center;padding:36px 0 44px;color:var(--muted);font-size:13px}
-footer .en{display:block;font-size:11.5px;letter-spacing:.08em;color:#8B8577;margin-top:2px}
+/* ---------- Royal Consultation Form (Protected Center Halo) ---------- */
+.consult-card{
+  background-color:var(--char);
+  background-image:
+    radial-gradient(ellipse 80% 78% at 50% 52%, var(--char) 64%, rgba(17,19,23,.88) 82%, transparent 100%),
+    var(--pat-dark);
+  border:1px solid #3A3322;
+  border-radius:24px;padding:26px 20px;color:var(--ivory);
+  box-shadow:0 20px 50px rgba(17,19,23,.14);
+}
+.consult-head{text-align:center;max-width:520px;margin:0 auto 18px}
+.consult-head .kicker{color:var(--gold);justify-content:center}
+.consult-head .kicker::before{background:var(--gold)}
+.consult-card h2{color:var(--gold);margin-bottom:6px}
+.consult-card .sub{font-size:14.5px;color:#CFC8B8}
+.form-grid{display:grid;grid-template-columns:1fr;gap:12px}
+label{display:block;font-size:13px;font-weight:700;color:#EAE4D7;margin-bottom:5px}
+input,select,textarea{
+  width:100%;font:inherit;font-size:15px;color:var(--char);
+  background:var(--ivory);border:1.5px solid #3A3322;border-radius:12px;
+  padding:12px 14px;transition:border-color .18s;
+}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold)}
+textarea{min-height:100px;resize:vertical}
+.btn-submit{
+  margin-top:16px;width:100%;font:inherit;font-weight:800;font-size:17px;
+  background:linear-gradient(180deg,#DFBE52 0%,#CFA532 100%);
+  color:var(--char);border:0;border-radius:14px;padding:15px;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;gap:9px;
+  box-shadow:0 8px 24px rgba(212,175,55,.2);
+}
+.btn-submit svg{width:21px;height:21px}
+.note{font-size:12.5px;color:#A59E8E;margin-top:12px;text-align:center}
 
-.fab{position:fixed;left:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:var(--char);color:var(--gold);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);border:1px solid #3A3322;z-index:9}
-.fab svg{width:28px;height:28px}
+/* ---------- Royal Closing Footer with Full Master Logo ---------- */
+footer{
+  background-color:var(--char);
+  background-image:
+    radial-gradient(ellipse 320px 220px at 50% 46%, var(--char) 68%, transparent 100%),
+    var(--pat-dark);
+  color:#CFC8B8;text-align:center;
+  padding:38px 20px 52px;margin-top:44px;
+  border-top:2px solid #2B2418;
+}
+.foot-emblem{width:124px;height:115px;display:block;margin:0 auto 10px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.4))}
+.foot-firm-ar{font-family:Amiri,serif;font-size:clamp(17px,4.6vw,22px);color:var(--gold);line-height:1.35;display:inline-block;white-space:nowrap}
+.foot-firm-en{display:block;font-size:clamp(9.8px,2.8vw,11.5px);font-weight:600;color:#B5AD9B;margin-top:2px;white-space:nowrap}
+.foot-rule{height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,55,.65),transparent);margin:12px auto;width:240px}
+.foot-motto{font-family:Amiri,serif;font-size:16.5px;color:var(--hi);margin-bottom:4px}
+.foot-meta{font-size:12.5px;color:#9A9383}
 
-@media (min-width:760px){
-  body{background:#EFEBE1}
-  .page{max-width:600px;margin:28px auto;background:var(--ivory);border-radius:28px;overflow:hidden;box-shadow:0 30px 80px rgba(17,19,23,.15)}
+/* ---------- Smart Non-Obstructing Floating WhatsApp Pill ---------- */
+.fab{
+  position:fixed;left:16px;bottom:16px;z-index:35;
+  height:46px;padding:0 15px;border-radius:999px;
+  background:var(--char);color:var(--gold);
+  border:1.5px solid var(--gold);
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:13px;font-weight:700;
+  box-shadow:0 8px 24px rgba(0,0,0,.32);
+  opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .22s,transform .22s;
+}
+.fab.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.fab svg{width:19px;height:19px}
+
+/* ==========================================================================
+   EXECUTIVE DESKTOP & TABLET LAYOUT (>= 880px)
+   ========================================================================== */
+@media (min-width:880px){
+  .topbar{position:sticky;transform:none}
+  .wrap{max-width:1060px;padding:0 32px}
+  .topnav{display:flex}
+
+  .stage{
+    background-image:
+      radial-gradient(ellipse 680px 420px at 50% 50%, var(--char) 64%, rgba(17,19,23,.88) 82%, transparent 100%),
+      var(--pat-dark);
+    padding:54px 0 50px;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:295px 1fr;gap:48px;
+    align-items:center;text-align:right;max-width:960px;margin:0 auto;
+  }
+  .emblem-wrap{width:275px;margin:0}
+  .hero-col{display:flex;flex-direction:column;align-items:flex-start}
+  .id-block{align-items:flex-start}
+  .hero h1{font-size:64px;margin:0 0 8px}
+  .id-firm-ar{font-size:18.5px}
+  .id-firm-en{font-size:14px}
+  .id-rule{background:linear-gradient(90deg,var(--gold),rgba(212,175,55,.15))}
+
+  .actions{max-width:540px;margin-top:24px;display:grid;grid-template-columns:1.25fr 1.75fr;gap:12px;align-items:stretch}
+  .btn-wa{padding:0 22px;font-size:17px}
+  .grid3{margin-top:0}
+
+  section{padding:58px 0 10px}
+  .about-box{padding:32px 34px}
+  .about-lead-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .pillars{grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px;padding-top:22px}
+
+  .cards{grid-template-columns:repeat(2,1fr);gap:18px}
+  .card{padding:24px 24px}
+
+  .steps{grid-template-columns:repeat(3,1fr);gap:16px}
+  .step{flex-direction:column;gap:12px;padding:22px}
+
+  .offices-grid{grid-template-columns:1fr 1fr;gap:18px}
+  .clist{grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+
+  .consult-card{padding:38px 44px;max-width:860px;margin:0 auto}
+  .form-grid{grid-template-columns:1fr 1fr;gap:16px}
+  .form-full{grid-column:1 / -1}
 }
 </style>
 </head>
 <body>
+
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M5.2 18.1A8.6 8.6 0 1 1 7.8 20l-4.2 1Z"/><g transform="translate(7.6 7.4) scale(.4)"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></g></symbol>
+  <defs>
+    <linearGradient id="goldHero" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#F3DC8A"/>
+      <stop offset="38%" stop-color="#D4AF37"/>
+      <stop offset="72%" stop-color="#E3C263"/>
+      <stop offset="100%" stop-color="#9A761E"/>
+    </linearGradient>
+  </defs>
+  <symbol id="i-wa" viewBox="0 0 24 24">
+    <path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M6.1 17.8A8.2 8.2 0 1 1 8.5 19.5l-3.7.9Z"/>
+    <g transform="translate(7.9 7.6) scale(.38)">
+      <path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+    </g>
+  </symbol>
   <symbol id="i-call" viewBox="0 0 24 24"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></symbol>
-  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.8 6.6 12 12.8l8.2-6.2"/></g></symbol>
-  <symbol id="i-save" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.5" cy="8.5" r="3.5"/><path d="M3 19.5c.8-3.3 3.4-5 6.5-5s5.7 1.7 6.5 5M18.5 8v6M15.5 11h6"/></g></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M3.8 6.6 12 12.8l8.2-6.2"/></g></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.5" cy="8.5" r="3.5"/><path d="M3 19.5c.8-3.3 3.4-5 6.5-5s5.7 1.7 6.5 5M18.5 8v6M15.5 11h6"/></g></symbol>
   <symbol id="i-scale" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17M7 20h10M5 6h14M5 6l-3 7a3 3 0 0 0 6 0ZM19 6l-3 7a3 3 0 0 0 6 0Z"/></g></symbol>
   <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6Z"/><path d="m8.8 12 2.2 2.2 4.2-4.4" stroke-linecap="round"/></g></symbol>
   <symbol id="i-doc" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M6 3h8l4 4v14H6Z"/><path d="M14 3v4h4M9 12h6M9 15.5h6M9 9h2"/></g></symbol>
   <symbol id="i-home" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M3.5 11 12 4l8.5 7M6 9.5V20h12V9.5M10 20v-5h4v5"/></g></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></g></symbol>
+  <symbol id="r01-emblem" viewBox="0 0 710 660"><path fill="url(#goldHero)" fill-rule="evenodd" d="M351.84 15.10C353.06 16.93 359.72 26.35 362.00 30.40C364.27 34.44 364.92 36.53 365.48 39.36C366.03 42.19 366.20 44.44 365.32 47.38C364.44 50.32 361.21 54.71 360.20 56.99C359.19 59.27 359.37 60.57 359.25 61.06C360.28 61.09 365.53 60.89 367.78 61.34C370.04 61.79 372.19 63.46 372.79 63.75C372.05 64.96 367.94 70.91 366.59 73.77C365.25 76.63 365.11 78.77 364.70 80.92C364.28 83.08 364.18 85.99 364.11 86.69C366.00 85.75 375.47 80.74 379.86 78.84C384.25 76.94 386.98 76.13 390.46 75.29C393.94 74.45 396.92 73.92 400.74 73.79C404.55 73.67 409.45 73.98 413.36 74.54C417.27 75.09 420.55 75.96 424.21 77.12C427.87 78.28 431.35 79.71 435.32 81.52C439.29 83.32 441.15 84.13 448.02 87.95C454.89 91.76 469.86 100.82 476.55 104.43C483.24 108.03 484.20 108.21 488.18 109.56C492.16 110.91 496.91 112.02 500.44 112.54C503.98 113.06 506.94 112.78 509.40 112.67C511.86 112.56 514.52 111.98 515.21 111.88C515.39 110.32 516.18 101.72 516.70 98.88C517.22 96.03 517.60 96.04 518.34 94.81C519.07 93.58 520.01 92.39 521.10 91.50C522.19 90.61 523.40 89.89 524.87 89.48C526.33 89.08 528.36 88.93 529.89 89.06C531.42 89.19 532.78 89.61 534.04 90.24C535.31 90.86 536.58 91.89 537.49 92.81C538.40 93.74 538.97 94.61 539.49 95.80C540.02 96.99 540.47 98.55 540.64 99.97C540.81 101.40 540.75 102.93 540.52 104.36C540.28 105.78 539.84 107.23 539.22 108.54C538.59 109.84 537.73 111.08 536.78 112.19C535.84 113.30 535.80 113.73 533.54 115.21C531.27 116.69 524.45 120.38 523.21 121.09C523.15 122.12 523.34 126.67 522.76 129.71C522.18 132.76 520.09 136.70 519.75 139.37C519.40 142.03 511.57 118.76 520.71 145.72C529.84 172.67 565.21 274.44 574.55 301.08C583.90 327.72 575.66 304.13 576.79 305.55C577.91 306.97 580.78 309.10 581.32 309.59C580.71 310.78 578.54 316.16 576.23 319.52C573.92 322.87 570.64 326.74 567.49 329.70C564.33 332.66 560.92 335.09 557.32 337.27C553.72 339.45 549.69 341.28 545.88 342.79C542.07 344.30 538.70 345.36 534.48 346.34C530.26 347.33 525.38 348.29 520.57 348.70C515.76 349.12 510.55 349.10 505.61 348.83C500.67 348.56 494.89 347.18 490.95 347.10C487.02 347.02 483.08 348.18 482.01 348.32C481.00 347.45 477.75 344.01 473.63 341.04C469.52 338.08 462.57 334.73 457.33 330.55C452.09 326.37 444.01 317.71 442.19 315.96C442.30 315.30 442.22 312.43 443.13 310.48C444.04 308.54 446.46 306.34 447.65 304.29C448.84 302.24 440.96 324.66 450.26 298.20C459.57 271.73 494.51 172.01 503.50 145.50C512.48 118.99 504.70 142.24 504.16 139.13C503.61 136.02 500.68 128.30 500.20 126.83C499.79 127.09 498.04 128.51 496.78 128.99C495.53 129.46 495.67 130.06 492.70 129.69C489.73 129.32 483.33 128.09 478.96 126.77C474.59 125.44 475.46 125.76 466.47 121.76C457.49 117.76 430.02 105.03 425.05 102.75C424.56 102.08 421.51 97.83 421.03 97.16C420.01 96.91 416.55 95.37 412.52 95.07C408.49 94.76 401.36 94.72 396.85 95.34C392.35 95.97 388.72 97.34 385.48 98.80C382.24 100.25 379.53 102.24 377.39 104.06C375.26 105.88 373.76 107.87 372.65 109.72C371.54 111.57 370.99 113.55 370.71 115.18C370.43 116.80 370.48 117.08 370.96 119.46C371.44 121.83 373.26 126.69 373.59 129.44C373.92 132.19 373.50 134.00 372.96 135.96C372.41 137.93 371.99 138.86 370.32 141.21C368.65 143.57 363.81 149.05 362.93 150.11C363.64 151.18 368.13 157.93 368.84 158.99C368.26 160.06 364.95 165.44 363.98 167.87C363.00 170.30 363.11 172.90 362.99 173.58C364.08 174.61 370.10 180.15 372.06 182.16C374.02 184.17 374.43 185.22 374.75 185.63C374.04 186.73 370.15 192.43 368.81 194.73C367.46 197.04 367.28 197.59 366.67 199.46C366.05 201.33 365.58 203.02 365.13 205.95C364.68 208.88 364.16 181.20 363.97 217.05C363.77 252.89 363.73 384.07 363.96 421.03C364.18 458.00 364.61 433.07 365.31 438.84C366.02 444.60 366.98 450.99 368.20 455.63C369.42 460.26 371.36 464.12 372.62 466.65C373.88 469.17 374.66 469.62 375.75 470.78C376.84 471.93 377.11 472.52 379.16 473.59C381.21 474.66 384.45 476.54 388.04 477.20C391.62 477.86 397.00 477.86 400.67 477.55C404.34 477.24 406.92 476.50 410.04 475.36C413.15 474.21 416.24 472.87 419.37 470.68C422.49 468.49 425.53 465.58 428.80 462.20C432.08 458.83 436.83 452.69 439.04 450.43C441.25 448.16 440.97 449.05 442.05 448.62C443.12 448.19 445.09 447.95 445.50 447.86C445.88 449.55 447.60 458.45 448.64 461.92C449.67 465.38 450.18 466.47 451.72 468.63C453.27 470.78 456.35 473.54 457.92 474.86C459.50 476.17 459.93 476.07 461.17 476.50C462.41 476.93 464.86 477.33 465.37 477.44C467.77 473.56 480.58 452.45 485.42 445.07C490.26 437.69 491.34 436.91 494.41 433.16C497.47 429.40 500.69 425.58 503.79 422.55C506.89 419.51 509.77 417.27 513.00 414.96C516.24 412.65 519.85 410.32 523.18 408.70C526.52 407.08 529.79 406.06 533.01 405.24C536.24 404.43 539.84 404.00 542.54 403.80C545.25 403.59 547.03 403.78 549.25 404.02C551.46 404.25 553.66 404.68 555.82 405.21C557.98 405.73 560.14 406.38 562.22 407.19C564.29 408.01 565.59 408.33 568.28 410.09C570.97 411.85 575.93 415.65 578.34 417.77C580.75 419.89 581.49 421.15 582.76 422.83C584.02 424.51 584.86 425.52 585.94 427.86C587.02 430.21 588.64 433.79 589.22 436.89C589.80 439.99 589.83 443.06 589.43 446.45C589.03 449.85 588.52 452.66 586.82 457.26C585.13 461.86 580.16 472.04 579.25 474.05C579.84 474.00 582.26 474.02 584.15 473.65C586.03 473.28 586.61 473.33 590.56 471.84C594.50 470.35 603.25 466.95 607.81 464.72C612.36 462.48 615.84 459.94 617.87 458.43C619.91 456.92 619.53 456.56 620.03 455.65C620.53 454.74 621.55 465.83 620.86 452.98C620.17 440.12 617.18 395.90 615.87 378.54C614.55 361.19 613.94 361.38 612.96 348.83C611.97 336.29 610.49 312.73 609.97 303.27C609.46 293.82 610.11 296.05 609.89 292.09C609.67 288.12 609.22 283.26 608.67 279.49C608.12 275.72 606.79 271.96 606.58 269.45C606.36 266.94 606.26 267.96 607.38 264.44C608.51 260.92 611.94 251.78 613.31 248.33C614.69 244.87 614.80 245.04 615.65 243.71C616.49 242.38 618.07 240.77 618.40 240.36C618.72 240.76 620.19 242.23 621.07 243.66C621.96 245.09 621.12 242.35 623.71 248.94C626.30 255.54 633.95 275.76 636.62 283.25C639.30 290.74 639.36 291.23 639.76 293.88C640.17 296.54 639.13 298.54 639.04 299.17C638.10 298.80 632.18 296.42 631.25 296.04C631.12 297.57 629.09 290.55 630.18 308.74C631.27 326.92 636.50 384.22 637.78 405.16C639.06 426.10 638.10 427.55 637.86 434.38C637.62 441.21 637.03 442.39 636.34 446.15C635.64 449.91 634.92 453.19 633.68 456.95C632.44 460.71 630.55 465.37 628.91 468.71C627.27 472.05 626.33 474.08 623.86 476.98C621.39 479.89 618.11 483.28 614.08 486.12C610.05 488.97 605.13 491.65 599.68 494.05C594.23 496.45 588.39 498.51 581.36 500.54C574.32 502.56 566.21 504.53 557.46 506.21C548.70 507.89 538.32 509.59 528.83 510.60C519.33 511.62 507.96 512.12 500.51 512.29C493.05 512.47 490.23 512.33 484.09 511.64C477.95 510.96 466.14 508.61 463.69 508.19C462.96 509.52 459.54 516.67 457.59 519.23C455.64 521.79 452.65 523.04 451.98 523.56C451.94 522.82 451.22 520.58 451.66 517.40C452.09 514.21 454.25 506.00 454.60 504.44C453.13 503.02 444.85 495.29 442.34 492.59C439.83 489.88 440.67 490.38 439.55 488.19C438.44 486.00 436.14 480.52 435.67 479.47C433.93 481.33 424.34 491.79 421.11 494.95C417.88 498.12 418.21 497.30 416.29 498.45C414.38 499.60 412.05 500.87 409.64 501.84C407.22 502.81 404.72 503.64 401.82 504.27C398.92 504.90 394.83 505.42 392.24 505.61C389.65 505.81 388.63 505.74 386.31 505.43C383.99 505.12 380.67 504.47 378.31 503.75C375.95 503.04 374.22 502.24 372.15 501.12C370.08 500.00 367.65 498.42 365.92 497.04C364.18 495.66 363.13 494.56 361.73 492.84C360.32 491.11 359.23 490.25 357.51 486.69C355.78 483.13 353.07 477.32 351.38 471.47C349.68 465.62 347.81 453.98 347.33 451.60C346.52 454.01 342.83 466.01 340.58 471.73C338.33 477.45 336.61 481.21 333.84 485.92C331.06 490.63 327.48 495.83 323.96 499.99C320.43 504.15 317.04 507.64 312.67 510.89C308.31 514.14 302.95 517.04 297.78 519.47C292.62 521.91 289.80 523.24 281.69 525.51C273.57 527.78 255.38 531.72 249.09 533.09C242.81 534.45 245.66 533.70 243.98 533.70C242.30 533.70 239.61 533.16 239.02 533.08C239.23 532.74 239.95 531.15 240.79 530.21C241.63 529.28 239.07 530.44 244.07 527.48C249.06 524.52 262.83 517.13 270.77 512.45C278.72 507.77 285.56 503.62 291.72 499.42C297.89 495.21 303.95 490.37 307.77 487.23C311.59 484.10 313.82 481.39 314.65 480.59C313.12 477.47 304.72 459.78 301.94 454.55C299.15 449.31 299.41 450.85 297.92 449.20C296.43 447.54 296.84 447.61 293.01 444.63C289.19 441.65 279.74 434.37 274.96 431.31C270.18 428.26 267.38 428.10 264.35 426.31C261.32 424.52 260.44 422.83 256.77 420.56C253.10 418.28 250.21 417.38 242.31 412.67C234.42 407.95 215.24 396.27 209.41 392.26C203.59 388.24 207.89 390.28 207.34 388.58C206.79 386.89 206.35 384.41 206.09 382.09C205.84 379.77 205.72 376.85 205.82 374.67C205.91 372.48 206.56 369.66 206.66 368.97C207.54 369.08 210.35 369.02 213.96 369.83C217.57 370.63 222.99 372.13 228.32 373.83C233.65 375.53 242.06 378.45 245.94 380.02C249.82 381.59 250.92 382.86 251.60 383.25C251.06 383.98 247.65 388.63 247.11 389.37C247.77 389.81 247.79 390.47 252.61 393.06C257.44 395.65 269.75 401.54 276.03 404.89C282.31 408.24 286.10 410.44 290.29 413.14C294.47 415.83 298.37 418.77 301.15 421.05C303.92 423.34 304.77 423.99 306.93 426.84C309.09 429.69 312.29 434.53 314.13 438.16C315.96 441.79 317.13 444.78 317.92 448.62C318.72 452.46 318.95 456.57 318.91 461.21C318.86 465.84 317.81 474.62 317.66 476.45C318.13 476.12 320.25 475.02 321.59 473.69C322.94 472.37 324.41 470.45 325.74 468.52C327.06 466.58 328.37 464.43 329.55 462.10C330.73 459.78 331.48 458.69 332.80 454.56C334.12 450.43 336.33 444.16 337.47 437.34C338.61 430.51 339.28 450.30 339.65 413.60C340.02 376.89 340.05 252.18 339.67 217.12C339.29 182.05 338.08 206.18 337.39 203.19C336.70 200.21 336.69 201.03 335.53 199.20C334.37 197.37 331.48 194.67 330.43 192.20C329.38 189.74 329.37 185.35 329.23 184.41C330.59 183.15 339.23 175.17 340.59 173.91C340.49 173.23 340.74 170.60 339.77 168.18C338.81 165.77 335.38 160.50 334.78 159.45C335.34 158.59 338.44 153.99 339.42 152.26C340.41 150.53 340.52 149.45 340.67 149.07C339.77 148.27 334.88 144.50 333.19 142.41C331.51 140.32 331.09 138.72 330.57 136.52C330.06 134.32 329.68 132.44 330.11 129.21C330.55 125.98 332.75 119.76 333.19 117.16C333.64 114.56 333.12 114.86 332.76 113.60C332.40 112.34 332.03 111.11 331.03 109.59C330.03 108.08 328.34 106.03 326.74 104.51C325.13 102.99 323.42 101.67 321.40 100.48C319.38 99.29 316.96 98.20 314.63 97.35C312.31 96.50 311.14 95.80 307.46 95.39C303.78 94.97 297.00 94.62 292.56 94.86C288.12 95.11 285.14 95.66 280.84 96.83C276.54 98.01 275.73 98.12 266.77 101.92C257.81 105.72 236.30 115.95 227.09 119.62C217.87 123.30 215.52 123.19 211.50 123.97C207.48 124.74 203.99 124.24 202.97 124.28C202.90 125.23 202.95 129.36 202.45 132.19C201.94 135.02 200.15 138.55 199.93 141.25C199.72 143.95 192.05 121.61 201.16 148.38C210.28 175.14 245.40 275.61 254.62 301.82C263.83 328.03 255.44 304.17 256.48 305.62C257.52 307.07 260.32 309.94 260.85 310.53C260.28 311.54 258.12 316.15 256.13 318.99C254.15 321.84 251.27 325.16 248.96 327.59C246.66 330.02 244.78 331.72 242.30 333.58C239.82 335.44 237.16 337.11 234.09 338.74C231.01 340.36 227.34 342.02 223.85 343.33C220.36 344.64 217.01 345.71 213.16 346.60C209.30 347.49 204.65 348.29 200.70 348.68C196.76 349.06 192.96 348.98 189.48 348.92C186.00 348.86 183.61 348.86 179.82 348.32C176.02 347.78 170.54 346.69 166.70 345.69C162.86 344.69 160.01 343.66 156.80 342.33C153.58 340.99 150.43 339.41 147.41 337.66C144.40 335.91 141.35 333.93 138.72 331.85C136.09 329.77 133.74 327.47 131.65 325.18C129.57 322.89 127.81 320.59 126.21 318.09C124.62 315.58 122.57 311.10 122.07 310.15C122.61 309.63 125.44 307.30 126.57 305.83C127.70 304.37 119.29 328.64 128.86 301.37C138.43 274.09 174.83 169.66 183.97 142.19C193.11 114.71 184.32 138.80 183.69 136.53C183.07 134.26 182.73 131.87 180.21 128.56C177.69 125.26 170.99 119.50 168.55 116.69C166.11 113.88 166.46 113.83 165.55 111.71C164.64 109.59 163.42 106.36 163.09 103.98C162.76 101.61 162.99 99.38 163.56 97.47C164.12 95.57 165.31 93.83 166.50 92.55C167.69 91.27 169.04 90.38 170.69 89.79C172.34 89.21 174.65 88.92 176.39 89.04C178.14 89.16 179.83 89.80 181.16 90.52C182.48 91.25 183.44 92.16 184.36 93.39C185.27 94.62 186.12 96.44 186.65 97.92C187.17 99.39 187.31 99.96 187.49 102.24C187.67 104.52 187.71 110.48 187.74 111.60C188.44 111.72 190.94 112.47 193.51 112.63C196.09 112.80 199.56 113.09 203.22 112.60C206.88 112.11 211.39 111.08 215.49 109.68C219.58 108.28 219.32 108.71 227.78 104.19C236.25 99.67 257.54 87.08 266.27 82.56C275.00 78.03 276.15 78.37 280.15 77.04C284.15 75.71 286.48 75.11 290.26 74.56C294.05 74.02 299.19 73.70 302.89 73.77C306.59 73.85 309.09 74.22 312.45 75.01C315.81 75.80 319.21 76.85 323.06 78.52C326.92 80.19 332.84 83.74 335.58 85.03C338.32 86.33 339.03 86.13 339.50 86.28C339.08 84.66 337.44 76.50 335.99 72.78C334.55 69.06 331.45 65.02 330.83 63.97C331.34 63.67 332.73 62.18 335.04 61.48C337.36 60.79 343.57 60.00 344.73 59.80C344.01 58.67 339.91 52.83 338.76 50.43C337.62 48.02 337.98 47.20 337.88 45.37C337.78 43.54 337.48 42.05 338.15 39.45C338.82 36.86 339.61 33.86 341.89 29.80C344.17 25.74 350.65 16.86 351.84 15.10Z M195.67 130.75C195.30 130.88 193.50 131.74 192.60 131.87C191.71 132.00 190.95 131.87 190.31 131.53C189.67 131.20 189.14 130.69 188.78 129.88C188.41 129.06 188.21 127.05 188.13 126.67C188.69 126.79 191.56 126.98 192.82 127.66C194.07 128.34 195.33 130.38 195.67 130.75Z M516.67 129.38C516.37 129.62 515.06 131.01 514.15 131.40C513.24 131.80 512.04 131.91 511.21 131.77C510.39 131.63 509.79 131.22 509.19 130.55C508.60 129.88 507.81 128.09 507.62 127.76C508.19 127.63 510.86 126.41 512.36 126.68C513.87 126.95 516.16 129.06 516.67 129.38Z M516.19 154.07C516.48 154.67 515.75 150.71 518.53 159.07C521.32 167.43 524.91 180.82 532.93 204.23C540.95 227.64 560.72 282.38 566.64 299.55C572.55 316.71 568.20 306.31 568.41 307.24C563.29 307.30 534.59 307.75 525.75 307.74C516.91 307.74 516.62 307.27 515.37 307.21C515.32 289.93 514.79 188.71 514.93 163.19C515.07 137.66 516.04 155.16 516.19 154.07Z M196.19 155.00C196.84 156.60 193.16 144.32 201.65 168.32C210.13 192.31 239.17 275.78 247.10 298.95C255.02 322.12 248.93 306.32 249.18 307.32C243.88 307.37 213.98 307.76 205.01 307.74C196.05 307.72 196.54 307.29 195.39 307.22C195.32 306.43 194.89 324.46 194.81 300.60C194.74 276.75 194.70 188.37 194.93 164.10C195.16 139.83 196.04 156.09 196.19 155.00Z M187.31 156.00C187.45 156.46 188.23 158.36 188.47 159.85C188.70 161.35 188.69 141.74 188.74 164.96C188.78 188.18 188.82 275.44 188.73 299.17C188.65 322.89 188.28 306.31 188.22 307.28C182.92 307.34 152.91 307.77 144.08 307.74C135.26 307.71 136.33 307.17 135.28 307.09C135.72 305.49 133.35 309.94 138.94 293.74C144.53 277.53 162.79 227.15 168.81 209.84C174.83 192.53 173.21 195.28 175.08 189.89C176.95 184.49 178.39 182.38 180.05 177.46C181.71 172.55 183.81 163.95 185.02 160.38C186.23 156.80 187.03 156.53 187.31 156.00Z M507.89 156.18C507.99 157.31 508.68 140.43 508.74 165.61C508.80 190.79 508.31 290.25 508.26 307.25C503.05 307.31 473.70 307.76 464.87 307.74C456.04 307.72 456.44 307.19 455.30 307.12C455.42 306.35 455.44 304.12 456.35 300.67C457.26 297.23 456.73 298.07 460.78 286.46C464.83 274.86 473.41 251.84 480.66 231.07C487.91 210.30 500.08 173.91 504.26 161.84C508.44 149.77 505.13 159.59 505.74 158.65C506.34 157.70 507.63 156.48 507.89 156.18Z M665.44 240.54C665.80 241.02 667.36 242.64 668.43 244.55C669.50 246.46 668.96 244.57 671.84 251.99C674.72 259.41 683.19 281.95 685.73 289.07C688.28 296.19 687.02 292.98 687.11 294.72C687.21 296.46 686.39 298.92 686.29 299.50C685.26 299.10 678.72 296.60 677.69 296.21C677.72 296.93 678.05 300.07 677.95 302.28C677.85 304.49 677.07 305.42 677.09 309.47C677.11 313.52 676.61 307.04 678.06 326.57C679.52 346.11 684.53 405.38 685.82 426.69C687.12 447.99 686.38 445.87 685.82 454.40C685.27 462.94 683.89 471.26 682.50 477.91C681.11 484.55 678.68 490.78 677.47 494.28C676.25 497.78 675.96 497.73 675.21 498.92C674.46 500.11 673.74 500.86 672.98 501.43C672.21 502.00 671.70 502.18 670.62 502.33C669.54 502.48 666.99 502.33 666.49 502.33C666.56 500.47 667.02 495.86 667.08 486.78C667.14 477.69 668.54 476.17 666.84 447.82C665.15 419.46 658.73 343.75 656.90 316.66C655.07 289.57 656.51 293.17 655.88 285.26C655.24 277.35 653.38 272.84 653.09 269.20C652.79 265.56 653.08 266.73 654.11 263.44C655.15 260.15 657.96 252.63 659.29 249.44C660.63 246.24 661.11 245.75 662.13 244.27C663.16 242.78 665.04 240.99 665.44 240.54Z M178.38 385.89C178.29 386.57 178.46 388.62 177.64 391.56C176.82 394.50 174.48 400.89 173.46 403.53C172.44 406.17 172.24 406.36 171.49 407.41C170.75 408.47 177.71 406.12 168.97 409.87C160.23 413.63 131.78 424.50 119.06 429.94C106.35 435.39 99.65 438.92 92.68 442.54C85.71 446.15 79.08 450.54 77.22 451.64C76.77 452.96 73.91 461.35 73.46 462.67C72.81 462.39 69.44 460.68 68.03 460.34C66.61 459.99 66.18 460.10 64.97 460.59C63.77 461.08 62.60 461.85 60.79 463.29C58.97 464.73 56.28 467.05 54.08 469.24C51.88 471.44 49.76 473.75 47.58 476.47C45.40 479.18 42.73 482.80 40.99 485.52C39.25 488.24 38.34 490.06 37.14 492.79C35.94 495.52 34.95 497.60 33.80 501.91C32.64 506.21 30.77 513.21 30.21 518.59C29.66 523.98 30.13 530.29 30.48 534.22C30.84 538.15 31.58 539.70 32.35 542.18C33.13 544.66 34.12 546.98 35.15 549.10C36.18 551.22 37.17 552.98 38.53 554.89C39.90 556.81 40.86 558.36 43.34 560.58C45.82 562.81 49.84 566.04 53.43 568.23C57.02 570.43 60.70 572.17 64.87 573.74C69.05 575.32 73.51 576.60 78.47 577.70C83.42 578.79 88.30 579.69 94.59 580.31C100.89 580.93 108.13 581.35 116.22 581.42C124.31 581.48 132.00 581.45 143.14 580.68C154.29 579.91 175.58 577.38 183.09 576.78C190.59 576.17 186.69 576.78 188.17 577.07C189.65 577.37 191.53 578.37 191.99 578.54C191.72 578.82 190.75 580.12 189.76 580.85C188.77 581.57 195.13 579.17 186.05 582.89C176.97 586.61 145.67 599.25 135.30 603.16C124.92 607.06 128.07 605.53 123.81 606.30C119.54 607.07 115.79 607.73 109.71 607.77C103.64 607.81 94.48 607.39 87.34 606.54C80.21 605.69 71.85 603.84 66.91 602.68C61.97 601.52 60.72 600.77 57.71 599.57C54.71 598.36 51.42 596.80 48.89 595.47C46.35 594.15 44.54 593.02 42.51 591.60C40.49 590.17 38.67 588.80 36.73 586.90C34.78 584.99 32.60 582.42 30.85 580.17C29.10 577.92 27.62 575.74 26.23 573.39C24.85 571.03 23.61 568.56 22.56 566.04C21.51 563.52 20.68 561.01 19.94 558.26C19.20 555.52 18.63 552.98 18.11 549.55C17.60 546.13 17.05 541.32 16.84 537.72C16.63 534.13 16.67 531.59 16.87 528.00C17.06 524.41 17.18 521.04 18.02 516.17C18.87 511.30 19.99 504.93 21.92 498.78C23.84 492.64 26.81 485.01 29.57 479.32C32.33 473.62 34.97 469.59 38.48 464.63C42.00 459.67 48.13 452.89 50.67 449.56C53.21 446.22 53.36 445.21 53.72 444.61C53.19 444.05 51.67 441.75 49.25 439.94C46.83 438.14 43.11 436.76 39.18 433.79C35.25 430.81 28.65 424.90 25.68 422.10C22.72 419.30 22.58 418.83 21.40 416.97C20.22 415.12 19.18 412.82 18.59 410.97C17.99 409.12 17.92 407.71 17.83 405.87C17.74 404.03 17.48 402.55 18.05 399.93C18.61 397.30 19.72 393.02 21.20 390.09C22.68 387.17 24.52 384.59 26.94 382.38C29.37 380.17 33.23 378.16 35.75 376.85C38.26 375.54 39.65 375.18 42.03 374.54C44.41 373.89 44.34 373.26 50.04 372.98C55.74 372.70 62.65 371.83 76.23 372.86C89.82 373.89 115.85 377.25 131.57 379.15C147.29 381.05 162.75 383.14 170.55 384.26C178.36 385.38 177.44 385.69 178.38 385.89Z M120.41 404.06C119.83 404.51 120.30 405.31 115.56 407.83C110.82 410.34 98.61 415.72 91.98 419.16C85.35 422.60 79.39 426.52 75.80 428.45C72.20 430.37 71.04 430.42 70.40 430.69C68.93 429.26 62.80 422.68 58.16 418.78C53.52 414.89 45.83 409.93 42.55 407.32C39.27 404.70 38.98 403.59 38.49 403.09C39.07 402.73 41.53 400.91 43.26 400.13C44.99 399.35 44.47 398.79 48.90 398.43C53.32 398.06 61.74 397.63 69.80 397.94C77.86 398.26 88.82 399.29 97.26 400.31C105.69 401.33 117.64 403.61 120.41 404.06Z M562.77 437.41C563.04 438.06 563.73 440.58 564.99 442.80C566.25 445.02 568.97 448.44 570.33 450.75C571.68 453.07 572.80 455.98 573.13 456.69C572.40 457.43 570.56 460.31 566.98 462.89C563.40 465.47 556.25 469.72 551.65 472.16C547.04 474.61 543.51 475.96 539.34 477.56C535.16 479.16 530.77 480.62 526.60 481.76C522.42 482.90 518.41 483.72 514.27 484.38C510.13 485.04 505.93 485.55 501.73 485.72C497.53 485.89 493.16 485.90 489.05 485.39C484.94 484.87 478.49 482.96 477.05 482.63C477.27 482.07 477.67 480.05 478.87 477.92C480.06 475.80 480.45 474.81 484.21 469.87C487.97 464.93 497.00 453.32 501.42 448.29C505.85 443.27 507.54 442.23 510.75 439.70C513.97 437.17 517.31 434.84 520.72 433.13C524.13 431.42 527.59 430.11 531.20 429.44C534.80 428.77 538.56 428.67 542.33 429.13C546.09 429.59 550.37 430.82 553.78 432.20C557.18 433.58 561.69 436.78 562.77 437.41Z M351.53 499.04C353.34 501.20 363.83 513.35 366.57 517.03C369.31 520.71 367.31 518.02 367.96 521.14C368.62 524.25 369.62 532.27 370.47 535.73C371.33 539.19 372.12 540.03 373.08 541.91C374.04 543.78 375.12 545.48 376.23 546.96C377.34 548.44 378.26 549.48 379.75 550.78C381.23 552.08 381.81 552.92 385.14 554.77C388.47 556.61 396.91 560.26 399.75 561.88C402.58 563.50 401.49 563.52 402.16 564.49C402.84 565.46 403.60 567.31 403.80 567.69C403.31 567.81 401.41 568.49 399.75 568.69C398.09 568.90 409.09 568.89 393.85 568.92C378.60 568.96 323.85 569.08 308.29 568.91C292.74 568.74 301.46 568.02 300.52 567.90C300.67 567.50 301.19 565.57 301.77 564.58C302.36 563.58 301.01 563.73 304.02 561.93C307.02 560.13 316.42 555.78 319.81 553.79C323.20 551.79 322.95 551.36 324.34 549.97C325.73 548.57 327.01 547.02 328.16 545.42C329.32 543.81 330.41 542.12 331.29 540.35C332.17 538.58 332.78 537.94 333.45 534.81C334.13 531.68 334.80 524.47 335.33 521.58C335.86 518.68 333.95 521.21 336.65 517.45C339.35 513.69 349.75 501.25 351.53 499.04Z M219.50 579.50L483.50 579.50C494.27 579.50 503.00 588.23 503.00 599.00L503.00 603.00C503.00 605.50 503.00 605.50 500.50 605.50L202.50 605.50C200.00 605.50 200.00 605.50 200.00 603.00L200.00 599.00C200.00 588.23 208.73 579.50 219.50 579.50Z M178.00 615.50L525.00 615.50C537.15 615.50 547.00 625.35 547.00 637.50L547.00 641.50C547.00 644.00 547.00 644.00 544.50 644.00L158.50 644.00C156.00 644.00 156.00 644.00 156.00 641.50L156.00 637.50C156.00 625.35 165.85 615.50 178.00 615.50Z"/></symbol>
 </svg>
 
-<div class="page">
-<header class="hero">
+<div class="topbar" id="topBar">
+  <div class="topbar-in">
+    <a class="brand-mini" href="#">
+      <svg aria-hidden="true"><use href="#r01-emblem"/></svg>
+      <div class="brand-mini-txt">
+        <b>مؤسسة الصلاح</b>
+        <span>للمحاماة والاستشارات القانونية</span>
+      </div>
+    </a>
+    <nav class="topnav" aria-label="أقسام الصفحة">
+      <a href="#about">عن المؤسسة</a>
+      <a href="#areas">مجالات التخصص</a>
+      <a href="#how">منهجية العمل</a>
+      <a href="#offices">المقرّان</a>
+      <a href="#consult">طلب استشارة</a>
+    </nav>
+    <a class="top-cta" href="#consult"><svg><use href="#i-wa"/></svg>احجز موعدًا</a>
+  </div>
+</div>
+
+<header class="stage hero" id="topStage">
   <div class="wrap">
-    <img class="logo" src="assets/R01_logo_metallic_raleway.svg" alt="شعار مؤسسة الصلاح">
-    <div class="pre">الأستاذ</div>
-    <h1>حسين صلاح</h1>
-    <div class="role"><b>مؤسس</b> مؤسسة الصلاح للمحاماة والاستشارات القانونية</div>
-    <div class="role-en en">Founder · Al Salah Law Firm &amp; Legal Consultancy</div>
-    <div class="rule"></div>
+    <div class="hero-inner hero-grid">
+      <div class="emblem-wrap">
+        <svg role="img" aria-label="شعار مؤسسة الصلاح للمحاماة والاستشارات القانونية"><use href="#r01-emblem"/></svg>
+      </div>
+
+      <div class="hero-col">
+        <div class="motto-pill"><i></i><span>العدل ينبع من الصلاح</span><i></i></div>
+
+        <div class="id-block" id="symBlock">
+          <div class="id-pre">الأستاذ</div>
+          <h1>حسين صلاح</h1>
+          <div class="id-founder">مؤسس</div>
+          <div class="id-firm-ar" id="firmAr">مؤسسة الصلاح للمحاماة والاستشارات القانونية</div>
+          <div class="id-firm-en en" id="firmEn">Founder · Al Salah Law Firm &amp; Legal Consultancy</div>
+          <div class="id-rule" id="firmRule"></div>
+        </div>
+
+        <nav class="actions" aria-label="تواصل سريع">
+          <a class="btn-wa" href="https://wa.me/201146131620"><svg><use href="#i-wa"/></svg>تواصل عبر واتساب</a>
+          <div class="grid3">
+            <a class="mini" href="tel:+201146131620"><svg><use href="#i-call"/></svg>اتصال مباشر</a>
+            <a class="mini" href="mailto:husseinsalahlaw@gmail.com"><svg><use href="#i-mail"/></svg>بريد رسمي</a>
+            <a class="mini" id="save" href="assets/hussein-salah.vcf"><svg><use href="#i-save"/></svg>احفظ الرقم</a>
+          </div>
+        </nav>
+      </div>
+    </div>
   </div>
 </header>
 
-<nav class="actions" aria-label="تواصل سريع">
-  <div class="wrap">
-    <a class="btn-wa" href="https://wa.me/201146131620"><svg><use href="#i-wa"/></svg>تواصل على واتساب</a>
-    <div class="grid3">
-      <a class="mini" href="tel:+201146131620"><svg><use href="#i-call"/></svg>اتصال</a>
-      <a class="mini" href="mailto:husseinsalahlaw@gmail.com"><svg><use href="#i-mail"/></svg>إيميل</a>
-      <a class="mini" id="save" href="assets/hussein-salah.vcf"><svg><use href="#i-save"/></svg>احفظ الرقم</a>
-    </div>
-  </div>
-</nav>
-
 <main class="wrap">
   <section id="about">
-    <div class="kicker">عن المؤسسة</div>
-    <h2>العدل ينبع من الصلاح</h2>
-    <p class="lead">مؤسسة الصلاح للمحاماة والاستشارات القانونية تقدّم التمثيل القانوني والاستشارات في القضايا الجنائية والمدنية والأحوال الشخصية والعقود والشركات.</p>
-    <p class="lead" style="margin-top:10px">نبدأ كل قضية بدراسة أوراقها دراسةً دقيقة، ونشرح للموكل موقفه بوضوح في كل مرحلة، ونلتزم التزامًا كاملًا بسرية كل ما يُعرض علينا.</p>
+    <div class="sec-head">
+      <div class="kicker">عن المؤسسة</div>
+      <h2>تمثيل قانوني رصين، وحفظ أمين للحقوق</h2>
+    </div>
+    <div class="about-box">
+      <div class="about-lead-grid">
+        <p class="lead">تضطلع <strong>مؤسسة الصلاح للمحاماة والاستشارات القانونية</strong> بأعمال التمثيل القانوني والمرافعة وتقديم المشورة المتخصصة أمام جهات التحقيق ومختلف درجات المحاكم، في القضايا الجنائية، والمنازعات المدنية، وقضايا الأحوال الشخصية، وصياغة العقود وتأسيس الشركات.</p>
+        <p class="lead" style="margin-top:10px" id="aboutP2">يقوم منهج العمل في المؤسسة على الفحص المتأني لمستندات كل ملف ووقائعه قبل إبداء الرأي، وإحاطة الموكل بمركزه القانوني الصحيح في كل مرحلة من مراحل الإجراءات، مع التزام مهني كامل بخصوصية الموكلين وسرية وثائقهم.</p>
+      </div>
+      <div class="pillars">
+        <div class="pillar"><i></i><div><b>دراسة متأنية للأوراق</b><span>قراءة فاحصة للوقائع والمستندات لبناء الدفوع والأسانيد على أساس قانوني سليم.</span></div></div>
+        <div class="pillar"><i></i><div><b>وضوح وصراحة تامة</b><span>بيان دقيق للموقف القانوني والخيارات الإجرائية المتاحة في كل خطوة دون غموض.</span></div></div>
+        <div class="pillar"><i></i><div><b>سرية مهنية مطلقة</b><span>صون كامل لخصوصية الموكلين وكافة ما يُعرض على المكتب من بيانات ومحررات.</span></div></div>
+      </div>
+    </div>
   </section>
 
   <section id="areas">
-    <div class="kicker">مجالات العمل</div>
-    <h2>كيف يمكننا مساعدتك</h2>
+    <div class="sec-head">
+      <div class="kicker">مجالات التخصص</div>
+      <h2>نطاق الممارسة والخدمات القانونية</h2>
+      <p class="sec-sub">عناية قانونية متكاملة للأفراد والشركات في أربعة مسارات رئيسية.</p>
+    </div>
     <div class="cards">
-      <div class="card"><svg><use href="#i-scale"/></svg><h3>القضايا الجنائية</h3><p>الدفاع في الجنح والجنايات، من مرحلة التحقيق حتى الحكم وطرق الطعن.</p></div>
-      <div class="card"><svg><use href="#i-doc"/></svg><h3>القضايا المدنية</h3><p>دعاوى التعويض والمطالبات المالية ونزاعات الملكية والإيجارات.</p></div>
-      <div class="card"><svg><use href="#i-home"/></svg><h3>الأحوال الشخصية</h3><p>النفقة والحضانة والرؤية والطلاق والخلع، وقضايا المواريث.</p></div>
-      <div class="card"><svg><use href="#i-shield"/></svg><h3>العقود والشركات</h3><p>صياغة العقود ومراجعتها، وتأسيس الشركات، والاستشارات القانونية للأعمال.</p></div>
+      <div class="card">
+        <div>
+          <div class="card-top"><div class="card-ico"><svg><use href="#i-scale"/></svg></div><h3>القضايا الجنائية</h3></div>
+          <p>الحضور والتمثيل القانوني في الجنح والجنايات، بدءًا من محاضر الاستدلالات وتحقيقات النيابة العامة، مرورًا بالمرافعة أمام محاكم الموضوع، وحتى إعداد مذكرات الاستئناف وطرق الطعن.</p>
+        </div>
+        <div class="card-tags"><span>تحقيقات النيابة</span><span>الجنح والجنايات</span><span>مذكرات الطعن</span></div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-top"><div class="card-ico"><svg><use href="#i-doc"/></svg></div><h3>القضايا المدنية</h3></div>
+          <p>مباشرة المنازعات والدعاوى المدنية، ودعاوى التعويض وجبر الضرر، والمطالبات المالية، ونزاعات الملكية والحيازة وصحة التعاقد، ودعاوى وعقود الإيجارات.</p>
+        </div>
+        <div class="card-tags"><span>التعويضات والمطالبات</span><span>نزاعات الملكية</span><span>قضايا الإيجارات</span></div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-top"><div class="card-ico"><svg><use href="#i-home"/></svg></div><h3>الأحوال الشخصية</h3></div>
+          <p>معالجة قضايا الأسرة بخصوصية ووعي قانوني هادئ؛ وتشمل دعاوى النفقة وما في حكمها، والحضانة والرؤية، والطلاق والخلع، وإعلامات الوراثة وتقسيم التركات.</p>
+        </div>
+        <div class="card-tags"><span>النفقة والحضانة</span><span>الطلاق والخلع</span><span>المواريث والتركات</span></div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-top"><div class="card-ico"><svg><use href="#i-shield"/></svg></div><h3>العقود والشركات</h3></div>
+          <p>إعداد العقود المدنية والتجارية وصياغتها ومراجعتها لضبط الالتزامات والوقاية من النزاع، وإنهاء إجراءات تأسيس الشركات وتعديلها، وتقديم الاستشارات القانونية للأعمال.</p>
+        </div>
+        <div class="card-tags"><span>صياغة ومراجعة العقود</span><span>تأسيس الشركات</span><span>استشارات الأعمال</span></div>
+      </div>
     </div>
   </section>
 
   <section id="how">
-    <div class="kicker">طريقة العمل</div>
-    <h2>ثلاث خطوات واضحة</h2>
-    <div class="steps">
-      <div class="step"><div><h3>تواصل معنا</h3><p>رسالة على واتساب أو مكالمة، ونحدد معك موعدًا مناسبًا.</p></div></div>
-      <div class="step"><div><h3>دراسة الأوراق</h3><p>نقرأ مستنداتك كاملة، ونستمع منك إلى تفاصيل الموقف.</p></div></div>
-      <div class="step"><div><h3>خطة واضحة</h3><p>نشرح لك موقفك القانوني والخيارات المتاحة والخطوة التالية بوضوح.</p></div></div>
+    <div class="sec-head">
+      <div class="kicker">منهجية العمل</div>
+      <h2>ثلاث خطوات منضبطة من التواصل حتى الإجراء</h2>
     </div>
-  </section>
-
-  <section id="contact">
-    <div class="kicker">بيانات التواصل</div>
-    <h2>نسعد بتواصلك</h2>
-    <div class="clist">
-      <a href="tel:+201146131620"><svg><use href="#i-call"/></svg><span>الهاتف وواتساب</span><b class="en">01146131620</b></a>
-      <a href="mailto:husseinsalahlaw@gmail.com"><svg><use href="#i-mail"/></svg><span>البريد الإلكتروني</span><b class="en">husseinsalahlaw@gmail.com</b></a>
+    <div class="steps">
+      <div class="step"><div><h3>التواصل وتنسيق الموعد</h3><p>اتصال هاتفي أو رسالة عبر واتساب لتحديد موعد مناسب في فرع التجمع الخامس أو فرع الهرم.</p></div></div>
+      <div class="step"><div><h3>فحص الأوراق والوقائع</h3><p>الاستماع الوافي لتفاصيل الموضوع والاطلاع الكامل على المستندات للوقوف على كافة جوانبه القانونية.</p></div></div>
+      <div class="step"><div><h3>بيان الموقف وخطة العمل</h3><p>توضيح المركز القانوني والخيارات المتاحة بشفافية، وتحديد المسار الإجرائي الأنسب قبل البدء.</p></div></div>
     </div>
   </section>
 
   <section id="offices">
-    <div class="kicker">المكاتب</div>
-    <h2>تشرفنا زيارتك</h2>
-    <div class="office">
-      <h3>مكتب التجمع الخامس</h3>
-      <p>53 مول الكابيتال، خلف محكمة القاهرة الجديدة، التجمع الخامس</p>
-      <a href="https://www.google.com/maps/search/?api=1&query=Capital+Mall+New+Cairo+Court+Fifth+Settlement"><svg><use href="#i-pin"/></svg>افتح على الخريطة</a>
+    <div class="sec-head">
+      <div class="kicker">المقرّان وبيانات التواصل</div>
+      <h2>تشرفنا زيارتكم وتواصلكم المباشر</h2>
     </div>
-    <div class="office">
-      <h3>مكتب الهرم</h3>
-      <p>1 شارع الجامع، آخر فيصل، الهرم، الجيزة</p>
-      <a href="https://www.google.com/maps/search/?api=1&query=Faisal+Haram+Giza"><svg><use href="#i-pin"/></svg>افتح على الخريطة</a>
+    <div class="offices-grid">
+      <div class="office">
+        <div>
+          <span class="office-badge">القاهرة الجديدة</span>
+          <h3>مكتب التجمع الخامس</h3>
+          <p><span class="num">53</span> مول الكابيتال، خلف محكمة القاهرة الجديدة، التجمع الخامس</p>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Capital+Mall+New+Cairo+Court+Fifth+Settlement" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>فتح الموقع على الخريطة</a>
+      </div>
+
+      <div class="office">
+        <div>
+          <span class="office-badge">الجيزة</span>
+          <h3>مكتب الهرم وفيصل</h3>
+          <p><span class="num">1</span> شارع الجامع، آخر فيصل، الهرم، الجيزة</p>
+        </div>
+        <a href="https://www.google.com/maps/search/?api=1&query=1+%D8%B4%D8%A7%D8%B1%D8%B9+%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9+%D8%A7%D8%AE%D8%B1+%D9%81%D9%8A%D8%B5%D9%84+%D8%A7%D9%84%D9%87%D8%B1%D9%85" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>فتح الموقع على الخريطة</a>
+      </div>
+    </div>
+
+    <div class="clist" id="contact">
+      <a href="tel:+201146131620">
+        <div class="clist-ico"><svg><use href="#i-call"/></svg></div>
+        <div class="clist-body"><span>الهاتف والواتساب المباشر</span><b class="num">01146131620</b></div>
+      </a>
+      <a href="mailto:husseinsalahlaw@gmail.com">
+        <div class="clist-ico"><svg><use href="#i-mail"/></svg></div>
+        <div class="clist-body"><span>البريد الإلكتروني الرسمي</span><b class="en">husseinsalahlaw@gmail.com</b></div>
+      </a>
     </div>
   </section>
 
   <section id="consult">
-    <form id="f">
-      <h2>اطلب استشارة</h2>
-      <p>اكتب موضوعك باختصار، وستصلنا رسالتك على واتساب مباشرة.</p>
-      <label for="n">الاسم</label><input id="n" required autocomplete="name">
-      <label for="t">نوع الموضوع</label>
-      <select id="t"><option>جنائي</option><option>مدني</option><option>أحوال شخصية</option><option>عقود وشركات</option><option>أخرى</option></select>
-      <label for="m">موضوعك باختصار</label><textarea id="m" required></textarea>
-      <button type="submit">إرسال على واتساب</button>
-      <p class="note">ما تكتبه هنا يُرسل لنا وحدنا، ولا يُحفظ على هذه الصفحة.</p>
+    <form class="consult-card" id="f">
+      <div class="consult-head">
+        <div class="kicker">تواصل مباشر وسري</div>
+        <h2>اطلب استشارة أو حدّد موعدًا</h2>
+        <p class="sub">اكتب ملخصًا موجزًا لموضوعك، وستنتقل رسالتك مباشرةً إلى واتساب المكتب للرد عليك وتحديد الموعد.</p>
+      </div>
+      <div class="form-grid">
+        <div>
+          <label for="n">الاسم الكريم</label>
+          <input id="n" required autocomplete="name" placeholder="الاسم ثلاثي أو اسم الشركة">
+        </div>
+        <div>
+          <label for="t">مجال الموضوع</label>
+          <select id="t">
+            <option>قضايا جنائية</option>
+            <option>منازعات مدنية</option>
+            <option>أحوال شخصية ومواريث</option>
+            <option>عقود وتأسيس شركات</option>
+            <option>استشارة قانونية أخرى</option>
+          </select>
+        </div>
+        <div class="form-full">
+          <label for="b">الفرع المفضّل للزيارة (اختياري)</label>
+          <select id="b">
+            <option value="تحديد بعد التواصل الهاتفي">تحديد بعد التواصل الهاتفي</option>
+            <option value="مكتب التجمع الخامس">مكتب التجمع الخامس — القاهرة الجديدة</option>
+            <option value="مكتب الهرم">مكتب الهرم — آخر فيصل</option>
+          </select>
+        </div>
+        <div class="form-full">
+          <label for="m">ملخص الموضوع باختصار</label>
+          <textarea id="m" required placeholder="اكتب نبذة مختصرة عن الموضوع أو الاستفسار القانوني..."></textarea>
+        </div>
+      </div>
+      <button class="btn-submit" type="submit"><svg><use href="#i-wa"/></svg>إرسال عبر واتساب</button>
+      <p class="note">تُرسل هذه الرسالة مباشرةً من هاتفك إلى واتساب المكتب، ولا يتم تخزين أي بيانات على الموقع.</p>
     </form>
   </section>
 </main>
 
 <footer>
-  مؤسسة الصلاح للمحاماة والاستشارات القانونية
-  <span class="en">AL SALAH LAW FIRM &amp; LEGAL CONSULTANCY</span>
+  <svg class="foot-emblem" aria-hidden="true"><use href="#r01-emblem"/></svg>
+  <div style="display:inline-flex;flex-direction:column;align-items:center;max-width:100%">
+    <div class="foot-firm-ar" id="footAr">مؤسسة الصلاح للمحاماة والاستشارات القانونية</div>
+    <span class="foot-firm-en en" id="footEn">AL SALAH LAW FIRM &amp; LEGAL CONSULTANCY</span>
+    <div class="foot-rule" id="footRule"></div>
+  </div>
+  <div class="foot-motto">«العدل ينبع من الصلاح»</div>
+  <div class="foot-meta">الأستاذ حسين صلاح — مؤسس المكتب · القاهرة الجديدة والجيزة</div>
 </footer>
-</div>
 
-<a class="fab" href="https://wa.me/201146131620" aria-label="واتساب"><svg><use href="#i-wa"/></svg></a>
+<a class="fab" id="fabWa" href="https://wa.me/201146131620" aria-label="تواصل عبر واتساب"><svg><use href="#i-wa"/></svg><span>واتساب</span></a>
 
 <script>
+// 1. Exact AR = EN = Gold Rule Width Symmetry (matching the Business Card spec)
+function syncSymmetry(){
+  const ar=document.getElementById('firmAr'), en=document.getElementById('firmEn'), rule=document.getElementById('firmRule');
+  const p2=document.getElementById('aboutP2');
+  if(p2) p2.style.marginTop = window.innerWidth >= 880 ? '0px' : '10px';
+  if(!ar||!en||!rule) return;
+  en.style.letterSpacing='0px';
+  const wAr=ar.getBoundingClientRect().width;
+  const wEn=en.getBoundingClientRect().width;
+  const chars=Math.max(1,(en.textContent||'').length-1);
+  if(wAr > wEn && (wAr - wEn)/chars < 3.2){
+    en.style.letterSpacing=((wAr - wEn)/chars).toFixed(3)+'px';
+  }
+  rule.style.width=wAr.toFixed(1)+'px';
+  const fAr=document.getElementById('footAr'), fEn=document.getElementById('footEn'), fRu=document.getElementById('footRule');
+  if(fAr && fEn && fRu){
+    fEn.style.letterSpacing='0px';
+    const fwA=fAr.getBoundingClientRect().width, fwE=fEn.getBoundingClientRect().width;
+    const fc=Math.max(1,(fEn.textContent||'').length-1);
+    if(fwA > fwE && (fwA - fwE)/fc < 4.5) fEn.style.letterSpacing=((fwA - fwE)/fc).toFixed(3)+'px';
+    fRu.style.width=fwA.toFixed(1)+'px';
+  }
+}
+if(document.fonts && document.fonts.ready) document.fonts.ready.then(syncSymmetry);
+window.addEventListener('load', syncSymmetry);
+window.addEventListener('resize', syncSymmetry);
+
+// 2. Smart reveal of Topbar (on Mobile) & Floating WhatsApp Pill only after scrolling past Hero
+const fab=document.getElementById('fabWa'), bar=document.getElementById('topBar'), heroEl=document.getElementById('topStage');
+if(heroEl && 'IntersectionObserver' in window){
+  new IntersectionObserver(es=>{
+    const past = !es[0].isIntersecting;
+    if(fab) fab.classList.toggle('show', past);
+    if(bar) bar.classList.toggle('vis', past);
+  },{threshold:0.08}).observe(heroEl);
+}
+
+// 3. Consultation Form -> Pre-filled WhatsApp message
 document.getElementById('f').addEventListener('submit',e=>{
   e.preventDefault();
   const v=id=>document.getElementById(id).value.trim();
-  const msg=`السلام عليكم، أنا ${v('n')}\nنوع الموضوع: ${v('t')}\n${v('m')}`;
+  const msg=`السلام عليكم، معكم ${v('n')}\nالمجال: ${v('t')}\nالموعد/الفرع: ${v('b')}\nالملخص: ${v('m')}`;
   location.href='https://wa.me/201146131620?text='+encodeURIComponent(msg);
 });
-// "Save number": on Android open the phone's own "new contact" screen, already filled in;
-// elsewhere (iPhone, desktop) open the contact card, which the phone offers to add to Contacts.
+
+// 4. Save Contact ("المستشار حسين صلاح"): Android native intent + iPhone/Desktop vCard fallback
 document.getElementById('save').addEventListener('click',e=>{
   if(!/Android/i.test(navigator.userAgent)) return;
   e.preventDefault();
